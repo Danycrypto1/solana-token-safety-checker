@@ -4,6 +4,8 @@ Paste a Solana token mint and get a plain-English risk card before you swap: pri
 
 Built from 1 Dec 2026 for the **Long Tail** hackathon by CoinGecko API × Superteam (Consumer Apps track). Everything in this repo was written during the hackathon.
 
+**Live demo: https://solana-token-safety-checker.vercel.app** · Data by CoinGecko API
+
 > The checklist is this app's own heuristic. Its flags and thresholds are not CoinGecko fields, and nothing here is financial advice.
 
 ![Home](docs/screenshots/home.png)
